@@ -416,10 +416,20 @@ button:disabled { cursor: default; opacity: .62; }
     .cabecera-catalogo .buscador { max-width: 100%; }
     .ficha { min-width: 0; padding: clamp(13px, 5vw, 22px); overflow-wrap: anywhere; }
     .barra { gap: 6px; }
-    .barra .marca { flex: 0 1 145px; min-width: 96px; max-width: 37vw; }
+    .barra .marca { flex: 0 1 145px; min-width: 80px; max-width: 32vw; }
     .barra .marca img { max-width: 100%; }
     .header-controles { min-width: 0; }
-    .cuenta summary { padding-inline: .5rem; overflow-wrap: anywhere; }
+    .cuenta summary {
+        padding-inline: .45rem;
+        font-size: .8rem;
+        white-space: nowrap;
+    }
+}
+@media (max-width: 400px) {
+    /* El texto no entra junto al logo: queda solo el icono, que sigue
+       teniendo nombre accesible por el texto oculto. */
+    .cuenta summary { font-size: 0; padding-inline: .5rem; }
+    .cuenta summary img { margin-right: 0; }
 }
 .perfil-identidad { display: flex; align-items: center; gap: .5rem; }
 .perfil-identidad img { width: 32px; height: 32px; object-fit: contain; }
